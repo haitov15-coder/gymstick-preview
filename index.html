@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Karantina:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=16">
-<script defer src="app.js?v=12"></script>
+<script defer src="app.js?v=13"></script>
 <script defer src="vendor/three.classic.js"></script>
 <script defer src="viewer3d.js?v=6"></script>
 <script defer src="moves3d.js?v=9"></script>
@@ -20,12 +20,6 @@
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
 
-<div class="proto" role="note">
-  <div class="wrap">
-    <span>אב־טיפוס לבחינה. הרכישה, הסל וסינון האימונים הם הדגמה בלבד, ומידע שעוד חסר מסומן בצהוב.</span>
-    <button type="button" data-draft-toggle aria-pressed="false">הסתרת סימוני הטיוטה</button>
-  </div>
-</div>
 
 <header class="header">
   <div class="wrap header__bar">
@@ -192,7 +186,6 @@
             <button type="button" class="pill" data-moves3d-view="side">מבט מהצד</button>
           </div>
         </div>
-        <p class="draft-note">הדמות והתנועות הן הדגמה ראשונית. לפני פרסום צריך אישור של מאמן על הדיוק של כל תנועה.</p>
       </div>
     </div>
   </section>
@@ -239,7 +232,6 @@
           </a>
         </li>
       </ul>
-      <p class="draft-note">הסרטונים מוצגים מיוטיוב. לפני פרסום כדאי לוודא מול Gymstick הבינלאומית שמותר להציג אותם באתר. כשפותחים את העמוד ישירות מהקובץ, הסרטון נפתח ביוטיוב ולא בתוך העמוד.</p>
 
       <div class="library" aria-labelledby="library-h">
         <div class="library__head">
@@ -385,7 +377,6 @@
             </a>
           </li>
         </ul>
-        <p class="draft-note">השמות בעברית והחלוקה לאזורי גוף נעשו לפי שמות התרגילים באנגלית, בלי צפייה בסרטונים. מאמן צריך לעבור עליהם לפני פרסום.</p>
       </div>
 
       <!-- the maker's printed plan, kept as a small row: the one thing here that can be printed and hung up -->
@@ -457,7 +448,6 @@
               <li>מוט פיברגלס שמתפרק לשני חלקים</li>
               <li>שתי גומיות התנגדות מלטקס טבעי</li>
               <li>לולאה לכף הרגל בקצה כל גומייה</li>
-              <li class="is-open draft-only"><span class="tbd">תיק נשיאה ופוסטר תרגילים: לאמת מה מגיע באריזה</span></li>
             </ul>
           </div>
         </div>
@@ -509,7 +499,6 @@
             <button class="btn btn--line btn--small viewer__reset" type="button" data-viewer-reset hidden>הצגת כל המוט</button>
           </div>
           <div class="viewer__fallback"><img src="img/kit-medium-angle.webp" width="1300" height="1300" alt="ערכת Gymstick כחולה: מוט, שתי גומיות ולולאה לכף הרגל בקצה כל גומייה" loading="lazy"></div>
-          <p class="draft-note">המודל נבנה לפי תמונות המוצר ואינו במידות מדויקות. את ההסברים על החלקים כדאי לאמת מול Gymstick הבינלאומית.</p>
         </div>
       </div>
       <div class="closeups closeups--three">
@@ -537,8 +526,6 @@
             <div><dt>אחיזה</dt><dd>ידית ספוג</dd></div>
             <div><dt>אחסון</dt><dd>בתיק, הרחק מאור שמש</dd></div>
             <div><dt>מותג</dt><dd><bdi lang="en">Gymstick</bdi>, פינלנד</dd></div>
-            <div><dt>מידות ומשקל</dt><dd><span class="tbd">יושלם</span></dd></div>
-            <div><dt>תכולת האריזה</dt><dd><span class="tbd">יושלם</span></dd></div>
           </dl>
           <p class="small muted">הגומיות מכילות לטקס טבעי, שעלול לגרום לתגובה אלרגית.</p>
         </div>
@@ -549,10 +536,6 @@
   <!-- reviews (a marked slot until real ones exist) and questions -->
   <section class="section" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
-      <div class="reviews-slot draft-only">
-        <h2 class="h3">מקום לביקורות של לקוחות</h2>
-        <p>כאן יוצגו רק ביקורות אמיתיות, עם שם הכותב. עדיין אין ביקורות להציג, ולכן האזור הזה לא יופיע באתר עד שיהיו.</p>
-      </div>
       <div class="faq-grid">
         <div class="section-head" style="margin-bottom: 0">
           <h2 id="faq-h">שאלות נפוצות</h2>
@@ -578,18 +561,6 @@
           <details>
             <summary>ילדים יכולים להתאמן עם הערכה?</summary>
             <div class="answer"><p>רק בהשגחת מבוגר. <bdi lang="en">Gymstick</bdi> הוא מכשיר כושר, לא צעצוע.</p></div>
-          </details>
-          <details>
-            <summary>כמה זמן לוקח המשלוח וכמה הוא עולה?</summary>
-            <div class="answer"><p><span class="tbd">יושלם: זמני אספקה, עלות המשלוח ואזורי החלוקה.</span></p></div>
-          </details>
-          <details>
-            <summary>אפשר להחזיר ערכה?</summary>
-            <div class="answer"><p><span class="tbd">יושלם: מדיניות ההחזרות, לפי התקנון המאושר.</span></p></div>
-          </details>
-          <details>
-            <summary>יש אחריות על הערכה?</summary>
-            <div class="answer"><p><span class="tbd">יושלם: תקופת האחריות ומה היא מכסה.</span></p></div>
           </details>
         </div>
       </div>
@@ -624,7 +595,6 @@
     </div>
     <div class="footer__legal">
       <p><bdi lang="en">Gymstick</bdi> הוא סימן מסחרי של <bdi lang="en">Gymstick International Oy</bdi>.</p>
-      <p class="draft-note">חסרים לפני פרסום: פרטי העסק ודרכי יצירת קשר, תקנון, מדיניות פרטיות והצהרת נגישות.</p>
     </div>
   </div>
 </footer>

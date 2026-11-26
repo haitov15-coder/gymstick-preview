@@ -12,19 +12,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Karantina:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=16">
-<script defer src="app.js?v=12"></script>
+<script defer src="app.js?v=13"></script>
 <script defer src="vendor/three.classic.js"></script>
 <script defer src="viewer3d.js?v=6"></script>
 </head>
 <body class="has-buybar">
 <a class="skip" href="#main">דילוג לתוכן</a>
 
-<div class="proto" role="note">
-  <div class="wrap">
-    <span>אב־טיפוס לבחינה. הרכישה והסל הם הדגמה בלבד, ומידע שעוד חסר מסומן בצהוב.</span>
-    <button type="button" data-draft-toggle aria-pressed="false">הסתרת סימוני הטיוטה</button>
-  </div>
-</div>
 
 <header class="header">
   <div class="wrap header__bar">
@@ -101,7 +95,6 @@
           <button class="btn btn--primary" type="button" data-add data-add-main>הוספה לסל</button>
         </div>
         <p class="buy__status" role="status" data-buy-status></p>
-        <p class="draft-note">ההוספה לסל היא הדגמה. חסרים עדיין: מלאי, ספק סליקה ותהליך תשלום.</p>
 
         <div>
           <h2>מה יש בערכה</h2>
@@ -109,7 +102,6 @@
             <li>מוט פיברגלס בשני חלקים, עם ידית ספוג</li>
             <li>שתי גומיות התנגדות מלטקס טבעי, בדרגת <bdi lang="en" data-level-name>Medium</bdi></li>
             <li>לולאה לכף הרגל בקצה כל גומייה</li>
-            <li class="is-open draft-only"><span class="tbd">תיק נשיאה ופוסטר תרגילים: לאמת מה מגיע באריזה</span></li>
           </ul>
         </div>
 
@@ -127,12 +119,7 @@
             <summary>חומרים ואחסון</summary>
             <div class="answer">
               <p>המוט עשוי פיברגלס, הגומיות לטקס טבעי והאחיזה ספוג. שומרים את הערכה בתיק, הרחק מאור שמש.</p>
-              <p><span class="tbd">יושלם: מידות, משקל ותכולת האריזה.</span></p>
             </div>
-          </details>
-          <details>
-            <summary>משלוח, החזרות ואחריות</summary>
-            <div class="answer"><p><span class="tbd">יושלם: זמני אספקה ועלות משלוח, מדיניות החזרות ותקופת האחריות.</span></p></div>
           </details>
         </div>
       </div>
@@ -173,7 +160,6 @@
             <button class="btn btn--line btn--small viewer__reset" type="button" data-viewer-reset hidden>הצגת כל המוט</button>
           </div>
           <div class="viewer__fallback"><img src="img/kit-medium-angle.webp" width="1300" height="1300" alt="ערכת Gymstick כחולה: מוט, שתי גומיות ולולאה לכף הרגל בקצה כל גומייה" loading="lazy"></div>
-          <p class="draft-note">המודל נבנה לפי תמונות המוצר ואינו במידות מדויקות. את ההסברים על החלקים כדאי לאמת מול Gymstick הבינלאומית.</p>
         </div>
       </div>
     </div>
@@ -240,7 +226,6 @@
     </div>
     <div class="footer__legal">
       <p><bdi lang="en">Gymstick</bdi> הוא סימן מסחרי של <bdi lang="en">Gymstick International Oy</bdi>.</p>
-      <p class="draft-note">חסרים לפני פרסום: פרטי העסק ודרכי יצירת קשר, תקנון, מדיניות פרטיות והצהרת נגישות.</p>
     </div>
   </div>
 </footer>

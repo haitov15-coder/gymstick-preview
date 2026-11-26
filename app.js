@@ -76,7 +76,7 @@
   paintCart();
   if (cartBtn) {
     cartBtn.addEventListener('click', function () {
-      say(count ? 'בסל ' + count + ' פריטים. זו הדגמה: עדיין אין תהליך תשלום.' : 'הסל ריק. זו הדגמה: עדיין אין תהליך תשלום.');
+      say(count ? 'בסל ' + count + ' פריטים.' : 'הסל ריק.');
     });
   }
 
@@ -287,7 +287,7 @@
       count += qty;
       store.set('gs-cart', String(count));
       paintCart();
-      var line = 'נוספו לסל ' + qty + ' × ערכת ⁨' + LEVELS[current].name + '⁩. זו הדגמה: עדיין אין תהליך תשלום.';
+      var line = 'נוספו לסל ' + qty + ' × ערכת ⁨' + LEVELS[current].name + '⁩.';
       buyStatus.textContent = line;
       say(line);
     };
